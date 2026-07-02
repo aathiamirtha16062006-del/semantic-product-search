@@ -1,0 +1,20 @@
+[
+  {"id": "p1", "title": "Cushioned Athletic Running Sneakers", "category": "footwear",
+   "description": "Lightweight breathable mesh shoes with memory-foam sole for long runs.",
+   "reviews": ["Super comfortable for daily 5k runs, my knees thank me.",
+               "Great cushioning but sizing runs half a size small.",
+               "Breathable and light, wore them all summer."]},
+  {"id": "p2", "title": "Noise-Cancelling Over-Ear Headphones", "category": "electronics",
+   "description": "Wireless bluetooth headphones with 30-hour battery and active noise cancellation.",
+   "reviews": ["ANC is fantastic on flights.", "Battery easily lasts a week of commuting.",
+               "Ear cups get a bit warm after a few hours."]},
+  {"id": "p3", "title": "Stainless Steel Insulated Water Bottle", "category": "home",
+   "description": "Keeps drinks cold 24h and hot 12h, leak-proof lid, 1 litre.",
+   "reviews": ["Ice still there next morning!", "Lid started leaking after a month."]},
+  {"id": "p4", "title": "Ergonomic Wireless Mouse", "category": "electronics",
+   "description": "Silent-click vertical mouse designed to reduce wrist strain.",
+   "reviews": ["Wrist pain gone after switching.", "Takes a day to get used to the shape."]},
+  {"id": "p5", "title": "Organic Cotton Crewneck T-Shirt", "category": "apparel",
+   "description": "Soft breathable everyday tee made from 100% organic cotton.",
+   "reviews": ["So soft, bought three.", "Shrunk slightly in the wash."]}
+]
